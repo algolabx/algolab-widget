@@ -181,9 +181,13 @@ function draw(ctx) {
   const pad = M.fillMaxSize().padding(E);
   if (f === "wide") return root(Column(pad, Row(M.fillMaxWidth().height(32), { verticalAlignment: middle, horizontalArrangement: gap(8) }, say("VN-Index", 13, Normal, K.soft), hero(20, M.weight(1, false)), change(13), W >= 340 ? Box(M.weight(1), { contentAlignment: Alignment.CenterEnd }, second("VN30")) : null),
     title(refresh), list(H - 2 * E - 68)));
-  const head = f === "tall" ? [Row(M.fillMaxWidth(), { verticalAlignment: middle }, say("VN-Index", 15, Normal, K.soft, M.weight(1)), refresh), hero(heroSize(vt, W - 2 * E)), change(15), H >= 360 ? second("VN30") : null, H >= 360 ? second("VN30F1M") : null]
+  // Tall: the % sits on the hero's line (baseline); the hero and the % shrink to share the width.
+  const chOf = sz => (pct(v[1]) || "--").length * 0.62 * sz + 8, chSz = heroSize(vt, W - 2 * E - chOf(15)) >= 20 ? 15 : 13;
+  const hsRow = heroSize(vt, W - 2 * E - chOf(chSz));
+  const heroLine = Row(M.fillMaxWidth(), { horizontalArrangement: gap(6) }, hero(hsRow, M.weight(1, false).alignByBaseline()), change(chSz, M.alignByBaseline()));
+  const head = f === "tall" ? [Row(M.fillMaxWidth(), { verticalAlignment: middle }, say("VN-Index", 15, Normal, K.soft, M.weight(1)), refresh), heroLine, H >= 360 ? second("VN30") : null, H >= 360 ? second("VN30F1M") : null]
     : [Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(6) }, say("VN-Index", 13, Normal, K.soft, M.weight(1), { autoSize: TextAutoSize.StepBased({ minFontSize: 10, maxFontSize: 13 }) }), change(13)), hero(heroSize(vt, W - 2 * E))];
-  const headH = f === "tall" ? 32 + heroSize(vt, W - 2 * E) * 1.2 + 18 + (H >= 360 ? 32 : 0) : 16 + heroSize(vt, W - 2 * E) * 1.2;
+  const headH = f === "tall" ? 32 + hsRow * 1.2 + (H >= 360 ? 32 : 0) : 16 + heroSize(vt, W - 2 * E) * 1.2;
   if (f === "tall" && view === "news") return root(Column(pad, title(refresh), list(H - 2 * E - 36)));
   return root(Column(pad, ...head, title(null), list(H - 2 * E - 36 - headH)));
 }
