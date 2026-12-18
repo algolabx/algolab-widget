@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) · **English**
 
-A Home Screen widget for the Vietnamese stock market: VN-Index, VN30, the VN30F1M futures contract, your watchlist, portfolio,
+A Home Screen widget for the Vietnamese stock market: VN-Index, VN30… (indices you can choose), your watchlist, portfolio,
 news, broker research and AlgolabX stock rankings — right on your Home Screen, with no app to open.
 
 The widget runs in the **Claude app** (Claude's Home Screen widgets) and reads live data through
@@ -34,14 +34,16 @@ and a guide to make the widget on your own phone.
 | Small | Large | Extra large (iPad) |
 | --- | --- | --- |
 | <img src="screenshots/ios-small.webp" width="200" alt="Small"> | <img src="screenshots/ios-large.webp" width="260" alt="Large"> | <img src="screenshots/ios-xl.webp" width="260" alt="Extra large"> |
-| VN-Index and VN30 | VN30F1M, VN-Index, VN30 and the tab bar | Adds a 5-minute VN30F1M candle chart for the whole session |
+| VN-Index and VN30 | 3 indices and the 7-icon bar | Adds a 5-minute candle chart for the 9:00–15:00 session |
 
 | Medium — Watchlist | Medium — News | Dark mode |
 | --- | --- | --- |
 | <img src="screenshots/ios-medium.webp" width="300" alt="Medium, watchlist"> | <img src="screenshots/ios-medium-news.webp" width="300" alt="Medium, news"> | <img src="screenshots/ios-large-dark.webp" width="220" alt="Dark mode"> |
 
-Lock Screen (iPhone): the line above the time shows VN-Index level and %, the rectangle below the time shows VN-Index, VN30
-and VN30F1M, and the circle shows VN-Index's % change.
+**Lock Screen (iPhone):** the line above the time shows VN-Index level and %, the rectangle below the time shows 3 indices,
+and the circle shows VN-Index's % change.
+
+<img src="screenshots/ios-lock.webp" width="520" alt="Algolab widget on the iPhone Lock Screen">
 
 ### Android
 
@@ -56,7 +58,8 @@ On Android you resize freely by dragging the widget's corner; each size picks wh
 
 ## Features
 
-- **Market:** VN-Index, VN30, VN30F1M with price and % change; iPhone also has Lock Screen widgets.
+- **Market:** VN-Index, VN30… with price and % change; you choose which indices show (sector indices, futures…); iPhone
+  also has Lock Screen widgets.
 - **Watchlist:** prices like `46,950 (▲0.2%)`, total volume and value (order-matched plus put-through). Add or remove symbols
   right on the widget: type a symbol and pick from suggestions ranked by market cap.
 - **Portfolio:** weight and P/L of each holding in your Algolab portfolio.

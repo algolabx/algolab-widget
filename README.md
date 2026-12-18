@@ -2,7 +2,7 @@
 
 **Tiếng Việt** · [English](README.en.md)
 
-Widget màn hình chính cho thị trường chứng khoán Việt Nam: VN-Index, VN30, hợp đồng VN30F1M, danh sách theo dõi, danh mục,
+Widget màn hình chính cho thị trường chứng khoán Việt Nam: VN-Index, VN30… (chỉ số tuỳ chỉnh được), danh sách theo dõi, danh mục,
 tin, báo cáo phân tích và bảng xếp hạng cổ phiếu AlgolabX — ngay trên màn hình chính, không cần mở ứng dụng nào.
 
 Widget chạy trong **ứng dụng Claude** (widget màn hình chính của Claude) và lấy dữ liệu thật qua
@@ -34,14 +34,16 @@ và hướng dẫn để bạn tạo widget cho máy mình.
 | Cỡ nhỏ | Cỡ lớn | Cỡ rất lớn (iPad) |
 | --- | --- | --- |
 | <img src="screenshots/ios-small.webp" width="200" alt="Cỡ nhỏ"> | <img src="screenshots/ios-large.webp" width="260" alt="Cỡ lớn"> | <img src="screenshots/ios-xl.webp" width="260" alt="Cỡ rất lớn"> |
-| VN-Index và VN30 | VN30F1M, VN-Index, VN30 và thanh mục | Thêm biểu đồ nến 5 phút cả phiên VN30F1M |
+| VN-Index và VN30 | 3 chỉ số và thanh 7 mục | Thêm biểu đồ nến 5 phút cả phiên 9h–15h |
 
 | Cỡ vừa — Theo dõi | Cỡ vừa — Thông tin | Giao diện tối |
 | --- | --- | --- |
 | <img src="screenshots/ios-medium.webp" width="300" alt="Cỡ vừa, danh sách theo dõi"> | <img src="screenshots/ios-medium-news.webp" width="300" alt="Cỡ vừa, tin"> | <img src="screenshots/ios-large-dark.webp" width="220" alt="Giao diện tối"> |
 
-Màn hình khoá (iPhone): dòng trên giờ hiện VN-Index với điểm và %, ô chữ nhật dưới giờ hiện VN-Index, VN30, VN30F1M, ô tròn
-hiện % thay đổi của VN-Index.
+**Màn hình khoá (iPhone):** dòng trên giờ hiện VN-Index với điểm và %, ô chữ nhật dưới giờ hiện 3 chỉ số, ô tròn hiện %
+thay đổi của VN-Index.
+
+<img src="screenshots/ios-lock.webp" width="520" alt="Widget Algolab trên màn hình khoá iPhone">
 
 ### Android
 
@@ -56,7 +58,8 @@ Android đổi cỡ tự do bằng cách kéo góc widget; mỗi cỡ tự chọ
 
 ## Tính năng
 
-- **Thị trường:** VN-Index, VN30, VN30F1M với giá và % thay đổi; iPhone có thêm widget màn hình khoá.
+- **Thị trường:** VN-Index, VN30… với giá và % thay đổi; chọn được chỉ số hiển thị (chỉ số ngành, phái sinh…); iPhone có
+  thêm widget màn hình khoá.
 - **Danh sách theo dõi:** giá dạng `46.950 (▲0,2%)`, tổng khối lượng và giá trị (khớp lệnh cộng thỏa thuận). Thêm, bớt mã
   ngay trên widget: gõ mã, có gợi ý mã theo vốn hoá.
 - **Danh mục:** tỷ trọng và lãi/lỗ từng mã trong danh mục của bạn trên Algolab.
