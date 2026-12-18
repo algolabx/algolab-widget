@@ -1,0 +1,65 @@
+{
+ "skill": "ac03dee0.7780d963",
+ "harness": "1.1",
+ "name": "Algolab",
+ "prompt": "Dùng algolabmcp (connector Data) để làm widget tên Algolab. Theo dõi danh sách theo dõi hoặc danh mục, chỉ số VN-Index, VN30, UPCoM (không hiện VN30F1M), tin doanh nghiệp, tin thị trường, báo cáo. Biểu đồ biến động ngày của VN-Index dạng nến, cố định 9-15h như trang chủ. Chạm một mã để xem biểu đồ của mã đó và mở sang Algolab. Gom cài đặt giao diện, ngôn ngữ, tài khoản, kết nối vào một mục. Có Alcor để trò chuyện. Thêm nút nói chuyện, chat với Alcor. Học cách trình bày của Investing: tin kèm mã và % thay đổi, nguồn, thời gian đăng; mã kèm mức thay đổi và %; tiêu đề mục mở trang đầy đủ. Biểu đồ biến động ngày phải giống trang chủ: nến 5 phút, có nến buổi trưa, cố định 9-15h, kèm khối lượng khớp lệnh và thỏa thuận. Nút nói chuyện dùng icon sóng âm như ChatGPT và Claude. Tin theo mã kèm giá và % như Investing. Chạm vào mã (ví dụ KDH) thì biểu đồ biến động đổi ngay thành biến động trong phiên của mã đó, không vẽ biểu đồ riêng. Cỡ vừa cũng có cài đặt. Bản đồ nhiệt theo vốn hóa, danh mục theo tỷ trọng. Theme đổi cả màu nền, đậm và rõ hơn, không đơn giản. Cỡ large: chạm được cả VN-Index để xem biến động ngày; chạm vào chỉ số cũng có logo Algolab và nút biểu đồ như khi chạm cổ phiếu. Tăng giảm dùng tam giác đặc lên xuống, không dùng dấu + −. Ghi rõ giá trị (GT) là khớp lệnh hay thỏa thuận. Mọi ô trên bản đồ nhiệt đủ thông tin. Danh mục có lãi lỗ. Tin và báo cáo theo mã phải có giá kèm %, ví dụ TPB 17 (▲2,6%). Cỡ vừa bỏ VN30, hiện VN-Index đang là bao nhiêu điểm. Để không thì widget tự nhảy trang liên tục. Báo cáo của VCI và SHIN hiện đúng như các báo cáo khác. Không hiện bộ đếm ở đầu. Chạm vào chỉ số hay mã thì bên cạnh GT khớp có giá trị thỏa thuận. Có đường kẻ giữa các dòng mã. Thiết kế lại kiểu liquid glass giống Apple và Algolab. Ở báo cáo, chữ đậm là mã cổ phiếu, ngành hoặc Vĩ mô; tên công ty chứng khoán (VCI, Shinhan) nằm ở chỗ như AlgolabX. Màu trong khung và ngoài khung không được lệch nhiều. Tin tức phải có thời điểm đăng ở mọi cỡ. Giá luôn viết dạng 7,9 (▲1,2%), % luôn chỉ 1 số sau dấu phẩy. Màu trong khung trùng với nền, xanh lá phải là xanh lá. Cỡ vừa: các nút ở trên, VN-Index hoặc tên danh mục ngay sát bên dưới, cả cụm nằm chính giữa khung theo chiều trên dưới. Chạm vào mã: 1 dòng tổng KL và giá trị. Chỉ số: khối lượng không có số sau dấu phẩy. VN30, UPCoM đều có điểm số. Danh mục có tỷ trọng từng mã. KL và giá trị: dưới 10 có 1 số sau dấu phẩy, từ 10 trở lên thì không; số lãi lỗ và NAV cũng vậy. Tin tức và báo cáo cũng có đường kẻ chia giữa các dòng. Giao diện xanh lá tên là Xanh lá. Danh sách theo dõi: KL và GT là tổng KL và tổng GT (khớp lệnh cộng thỏa thuận). Danh mục có tiêu đề mỗi cột. Nến buổi trưa và sau khi đóng cửa, khi không khớp lệnh, màu xám, không phải xanh. Tin doanh nghiệp phải đủ tất cả tin hôm nay. KL luôn đứng trước GT. Mặc định hiển thị dạng danh sách. Bảng danh mục: tiêu đề cột là Mã, %, Lãi/lỗ, Giá; cột Lãi/lỗ ghi + hoặc −, không ghi chữ lãi, lỗ. Mọi trang đều có đường kẻ giữa 2 dòng. Dùng dữ liệu đã lưu khi chuyển qua lại, chỉ đọc lại khi có dữ liệu mới, để chuyển cho nhanh. Trong cài đặt chọn được chỉ số ở đầu widget từ mọi loại dữ liệu của Algolab: cỡ vừa chọn 1, cỡ lớn và rất lớn chọn 3. Cỡ rất lớn: đầu biểu đồ ghi điểm số và % như VN30, không ghi 2,84 điểm. Cài đặt có nút mở trang thiết lập danh mục, cảnh báo, tài khoản; danh sách theo dõi thêm, bớt mã ngay trong cài đặt. Cỡ rất lớn: biểu đồ gốc là của chỉ số đầu tiên đang chọn, không cố định VN-Index. Trong cài đặt, mục Hiển thị chỉ số nằm ở dòng cuối cùng. Nút Algolab mang đúng logo và màu của Algolab. Trong cài đặt có chọn khung thời gian của đồ thị: 5 phút, 15 phút, 1 giờ, ngày, tuần, tháng. Nền tối hơn, màu xanh đỏ chuẩn và rõ nét, không bị nhờ. Logo Algolab không có khung quanh. Màu logo theo màu giao diện đang chọn, như trên trang. Mục chuông là Thông báo, chỉ gồm nhiều tin hệ thống khác nhau, không phải tín hiệu phái sinh. Tin của danh sách theo dõi nằm trong mục Theo dõi, sự kiện của danh mục nằm trong mục Danh mục (tin, báo cáo, cảnh báo giá đã chạm), không nằm ở Thông báo; KDH, SZC phải đủ sự kiện. Tín hiệu và xếp hạng là 1 icon riêng trên thanh menu, có 2 tab Cổ phiếu và Phái sinh. Tin thị trường, tin doanh nghiệp và báo cáo phân tích gom thành 1 mục có tab, tin thị trường đứng đầu, tab tin công ty tên là Online. Logo Algolab mở trang algolab.vn/ticker/MÃ, nút icon (không chữ) mở trang biểu đồ. Cỡ vừa bỏ nút cài đặt, trở về như cũ. Tối ưu số request MCP của người dùng. Xếp hạng cổ phiếu chuyển trái phải để thấy cả bảng, không chỉ top 5. Phái sinh liệt kê tín hiệu, xác suất và lãi lỗ từng ngày. Tin thị trường như trang chủ: tổng kết các phiên kèm tin trong phiên; có tổng kết của phiên nào thì thay thế toàn bộ tin trong phiên đó. Xếp hạng cổ phiếu chuyển trái phải để thấy cả bảng, không chỉ top 5. Phái sinh liệt kê tín hiệu, xác suất và lãi lỗ từng ngày. Tin thị trường như trang chủ: tổng kết các phiên kèm tin trong phiên; có tổng kết của phiên nào thì thay thế toàn bộ tin trong phiên đó. Xếp hạng cổ phiếu chuyển trái phải để thấy cả bảng, không chỉ top 5. Phái sinh liệt kê tín hiệu, xác suất và lãi lỗ từng ngày. Tin thị trường như trang chủ: tổng kết các phiên kèm tin trong phiên; có tổng kết của phiên nào thì thay thế toàn bộ tin trong phiên đó. Tab Báo cáo: báo cáo mới nhất xếp ở đầu. Tin online và báo cáo phải cập nhật trong ngày. Xếp hạng cổ phiếu: thứ hạng 1-5 chỉ ghi 1 dòng tiêu đề, không ghi top 1-5. Phái sinh liệt kê nhiều ngày, dữ liệu quá khứ phải đúng, không ghi tỷ lệ kiểm định.  Khi chạm vào chỉ số: logo Algolab nằm bên trái nút biểu đồ, khớp lệnh và thỏa thuận gọn trong 1 dòng, ví dụ Khớp lệnh 90tr cp (1.635 tỷ) • Thỏa thuận 16tr cp (277 tỷ). Xếp hạng cổ phiếu ghi cả giờ phút. Cỡ nhỏ có view Thị trường gồm VN-Index và VN30. Tối ưu số request: bấm làm mới chỉ đọc mục đang xem. Theo dõi và Danh mục có tab Thông tin: mọi sự kiện trên biểu đồ của các mã (tin, công bố, báo cáo mã, báo cáo ngành, vĩ mô), sự kiện chung của nhiều mã chỉ hiện một lần. Tab Phái sinh: mặc định Kochab, nhấn để đổi sang Polaris, không có mũi tên cạnh tên, không hiện Ursa; lịch sử 10 phiên gần nhất gồm vị thế, xác suất, giá VN30F1M, lãi/lỗ, luỹ kế, lý do. Cỡ nhỏ: mở đầu bằng Thị trường (VN-Index, VN30); chạm mã mở trang mã; có thêm mục Cài đặt. Mặc định cập nhật mỗi 5 phút. Chạm vào báo cáo mở đúng báo cáo đó trên algolab.vn, không ra trang tổng hợp. Cài đặt có đếm số request trong ngày của widget và của tài khoản. Chỉ tự đọc mục đang mở để tiết kiệm request, mục khác đọc khi mở. Change: dùng connector tên Algolab (đổi từ Data) để mọi người dùng Algolab cài được widget. Màn hình khoá phải thấy widget Algolab: dòng trên giờ VN-Index điểm và %, ô chữ nhật VN-Index, VN30, VN30F1M, ô tròn % VN-Index; bỏ chữ hạng 1-5 ở xếp hạng.",
+ "look": {
+  "level": 2,
+  "style": "Liquid glass",
+  "idea": "The market, my symbols and their news",
+  "hero": "VN-Index on a pane of glass, over the bar of views and the watchlist, portfolio or news",
+  "archetype": "board",
+  "palette": "an aurora in 1 of 6 hues of algolab.vn (navy first), panes of see-through white with a bright hairline rim, the picked view in the bright accent; green up, red down, yellow flat",
+  "type": "default, hero 20 to 28, rows 13"
+ },
+ "hosts": [
+  "algolab.vn",
+  "zalo.me",
+  "vietstock.vn",
+  "cafef.vn",
+  "fireant.vn",
+  "nhadautu.vn",
+  "vietnamfinance.vn",
+  "nguoiquansat.vn"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Algolab",
+  "tools": [
+   "get_quotes",
+   "get_my_watchlist",
+   "get_my_portfolio",
+   "get_news",
+   "get_research_reports",
+   "get_my_alerts",
+   "get_price_history",
+   "get_macro",
+   "get_intelligence",
+   "call_function",
+   "edit_watchlist"
+  ],
+  "reads": [
+   "get_my_portfolio",
+   "get_my_watchlist",
+   "get_news",
+   "get_price_history",
+   "get_quotes",
+   "get_research_reports"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "asked",
+   "words": "setting sao lại ko có tần suất cập nhật dữ liệu (5, 15, 30, 60 phút trong cài đặt)",
+   "minutes": 5
+  },
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "every": 5,
+   "words": "Để ko thì widget tự nhảy trang liên tục"
+  }
+ ]
+}
