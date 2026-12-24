@@ -1,59 +1,59 @@
 {
- "harness": "2.0",
- "platform": "android",
- "name": "Algolab",
- "prompt": "Bản Android của widget Algolab trên iPhone: VN-Index, VN30, VN30F1M; danh sách theo dõi (thêm, bớt mã), danh mục có tỷ trọng và lãi/lỗ; tin thị trường, tin online, báo cáo phân tích; xếp hạng cổ phiếu Bellatrix, Rigel và tín hiệu phái sinh Kochab, Polaris; biểu đồ nến 5 phút trong phiên của VN-Index hoặc mã được chạm. Giá dạng 13.150 (▲0,4%), tam giác đặc lên xuống, đường kẻ giữa các dòng, giao diện Đỏ rượu như algolab.vn. Tối ưu số request: chỉ đọc mục đang mở. Change: cập nhật 5 phút. Change: dùng connector tên Algolab (đổi từ Data). Change: bản dọc để % của chỉ số lớn chung hàng với số tuyệt đối.",
- "look": {
-  "level": 2,
-  "style": "Wine market board",
-  "manner": true,
-  "idea": "The market, my symbols and their news",
-  "hero": "VN-Index, or the three quotes in a box in large",
-  "archetype": "board",
-  "palette": "wine red of algolab.vn: blush ground, a deeper box, crimson accent; green up, red down, yellow flat",
-  "type": "default, hero 20 to 34, rows 13 and 15"
- },
- "hosts": [
-  "algolab.vn",
-  "vietstock.vn",
-  "cafef.vn",
-  "fireant.vn",
-  "nhadautu.vn",
-  "vietnamfinance.vn",
-  "nguoiquansat.vn"
- ],
- "connector": {
+  "harness": "2.0",
+  "platform": "android",
   "name": "Algolab",
-  "tools": [
-   "get_my_watchlist",
-   "get_quotes",
-   "get_my_portfolio",
-   "get_news",
-   "get_research_reports",
-   "get_price_history",
-   "call_function",
-   "edit_watchlist"
+  "prompt": "Bản Android của widget Algolab trên iPhone: VN-Index, VN30, VN30F1M; danh sách theo dõi (thêm, bớt mã), danh mục có tỷ trọng và lãi/lỗ; tin thị trường, tin online, báo cáo phân tích; xếp hạng cổ phiếu Bellatrix, Rigel và tín hiệu phái sinh Kochab, Polaris; biểu đồ nến 5 phút trong phiên của VN-Index hoặc mã được chạm. Giá dạng 13.150 (▲0,4%), tam giác đặc lên xuống, đường kẻ giữa các dòng, giao diện Đỏ rượu như algolab.vn. Tối ưu số request: chỉ đọc mục đang mở. Change: cập nhật 5 phút. Change: dùng connector tên Algolab (đổi từ Data). Change: bản dọc để % của chỉ số lớn chung hàng với số tuyệt đối. Change: xếp hạng 15 phút dùng mô hình Alnilam thay Rigel. Change: bảng xếp hạng hiện trước là mô hình mặc định do MCP trả về (tên, giờ, cách mua đều đọc từ MCP), không ghi cứng tên mô hình.",
+  "look": {
+    "level": 2,
+    "style": "Wine market board",
+    "manner": true,
+    "idea": "The market, my symbols and their news",
+    "hero": "VN-Index, or the three quotes in a box in large",
+    "archetype": "board",
+    "palette": "wine red of algolab.vn: blush ground, a deeper box, crimson accent; green up, red down, yellow flat",
+    "type": "default, hero 20 to 34, rows 13 and 15"
+  },
+  "hosts": [
+    "algolab.vn",
+    "vietstock.vn",
+    "cafef.vn",
+    "fireant.vn",
+    "nhadautu.vn",
+    "vietnamfinance.vn",
+    "nguoiquansat.vn"
   ],
-  "reads": [
-   "get_my_watchlist",
-   "get_quotes",
-   "get_my_portfolio",
-   "get_news",
-   "get_research_reports",
-   "get_price_history"
+  "connector": {
+    "name": "Algolab",
+    "tools": [
+      "get_my_watchlist",
+      "get_quotes",
+      "get_my_portfolio",
+      "get_news",
+      "get_research_reports",
+      "get_price_history",
+      "call_function",
+      "edit_watchlist"
+    ],
+    "reads": [
+      "get_my_watchlist",
+      "get_quotes",
+      "get_my_portfolio",
+      "get_news",
+      "get_research_reports",
+      "get_price_history"
+    ]
+  },
+  "input": {
+    "action": "add",
+    "hint": "Thêm mã, ví dụ FPT",
+    "sample": "FPT"
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "asked",
+      "words": "cập nhật 5 phút",
+      "minutes": 5
+    }
   ]
- },
- "input": {
-  "action": "add",
-  "hint": "Thêm mã, ví dụ FPT",
-  "sample": "FPT"
- },
- "updates": [
-  {
-   "kind": "poll",
-   "origin": "asked",
-   "words": "cập nhật 5 phút",
-   "minutes": 5
-  }
- ]
 }

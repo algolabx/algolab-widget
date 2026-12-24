@@ -65,8 +65,8 @@ Android đổi cỡ tự do bằng cách kéo góc widget; mỗi cỡ tự chọ
 - **Danh mục:** tỷ trọng và lãi/lỗ từng mã trong danh mục của bạn trên Algolab.
 - **Tin và báo cáo:** tin thị trường AlgolabX, tin doanh nghiệp của các mã đang theo dõi, báo cáo phân tích của công ty
   chứng khoán kèm giờ đăng; chạm để mở đúng bài trên algolab.vn.
-- **Xếp hạng và tín hiệu:** bảng xếp hạng cổ phiếu Bellatrix (cuối ngày) và Rigel (15 phút), tín hiệu phái sinh Kochab và
-  Polaris theo từng phiên.
+- **Xếp hạng và tín hiệu:** bảng xếp hạng cổ phiếu của mô hình mặc định trên Algolab (tên, giờ chấm, ATC/ATO đọc từ MCP) và
+  Bellatrix (cuối ngày), tín hiệu phái sinh Kochab và Polaris theo từng phiên.
 - **Biểu đồ trong phiên:** nến 5 phút 9h–15h kèm khối lượng; chạm một mã để xem biểu đồ của mã đó; đổi khung 5 phút → tháng.
 - **Cài đặt:** 6 giao diện màu theo algolab.vn, tiếng Việt hoặc English, đếm lượt gọi trong ngày.
 - **Tiết kiệm lượt gọi:** mỗi lần làm mới chỉ đọc mục đang mở; bảng giá gom mọi mã vào một lượt gọi.
@@ -202,6 +202,8 @@ dùng thêm `get_my_alerts`, `get_macro`, `get_intelligence`. Tài liệu công 
 
 ## Lịch sử phiên bản
 
+- **23/12/2026** — Bảng xếp hạng đầu tiên luôn theo mô hình mặc định do MCP trả về: Algolab đổi mô hình thì widget tự đổi
+  theo, không cần cập nhật. Bỏ dòng "hạng 1–5" và tên thuật toán.
 - **18/12/2026** — Bản đầu tiên, cùng Algolab MCP 4.3: widget iPhone/iPad (có màn hình khoá) và Android; bảng xếp hạng
   Rigel/Bellatrix đầy đủ, thỏa thuận trong phiên, sửa danh sách theo dõi một chạm.
   Chi tiết MCP: [lịch sử phiên bản Algolab MCP](https://mcp.algolab.vn/library/changelog).

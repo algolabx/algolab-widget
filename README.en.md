@@ -65,8 +65,8 @@ On Android you resize freely by dragging the widget's corner; each size picks wh
 - **Portfolio:** weight and P/L of each holding in your Algolab portfolio.
 - **News and reports:** AlgolabX market news, company news on the stocks you follow, broker research with its time; tap to
   open the item on algolab.vn.
-- **Rankings and signals:** Bellatrix (end-of-day) and Rigel (15-minute) stock rankings, and Kochab and Polaris futures
-  signals by session.
+- **Rankings and signals:** stock rankings from Algolab's default model (its name, scoring time and ATC/ATO come from the MCP) and
+  from Bellatrix (end-of-day), and Kochab and Polaris futures signals by session.
 - **Intraday chart:** 5-minute candles from 9:00 to 15:00 with volume; tap a symbol for its own chart; switch 5-minute → monthly.
 - **Settings:** 6 colour themes from algolab.vn, Vietnamese or English, a daily request counter.
 - **Light on requests:** each refresh reads only the open view; one quotes call covers every symbol.
@@ -202,6 +202,8 @@ iPhone version also uses `get_my_alerts`, `get_macro`, `get_intelligence`. Tool 
 
 ## Version history
 
+- **23/12/2026** — The first ranking board always follows the default model the MCP returns: when Algolab changes the
+  model, the widget follows with no update. Removed the "rank 1–5" line and the algorithm name.
 - **18/12/2026** — First release, with Algolab MCP 4.3: iPhone/iPad (with Lock Screen) and Android widgets; full
   Rigel/Bellatrix rankings, intraday put-through, one-tap watchlist edits.
   MCP details: [Algolab MCP version history](https://mcp.algolab.vn/library/changelog).
